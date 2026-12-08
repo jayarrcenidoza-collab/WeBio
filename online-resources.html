@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WEBIO | Online Resources</title>
+
+<style>
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4fff7;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: #082817;
+    color: white;
+    padding: 20px 8%;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* HEADER BRAND AND LOGO */
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.header-brand h1 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* BACK TO HOME BUTTON */
+.home-button {
+    display: inline-block;
+    background: white;
+    color: #14532d;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.home-button:hover {
+    background: #d9ffe5;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 35px 80px;
+}
+
+/* VERTICAL SPACING */
+.section-spacing {
+    height: 110px;
+}
+
+/* GREEN TOPIC BOX */
+.topic-heading {
+    background: #14532d;
+    color: white;
+    padding: 28px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+.topic-heading h2 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+/* WEBSITE GRID */
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* WEBSITE CARDS */
+.resource-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #14532d;
+    border: 1px solid #d5eadb;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.10);
+    transition: 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 190px;
+}
+
+.resource-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 9px 18px rgba(0,0,0,0.15);
+    border-color: #14532d;
+}
+
+.resource-card h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+/* WEBSITE LOGOS */
+.site-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+/* FOOTER */
+footer {
+    background: #14532d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 750px) {
+
+    .resource-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .header-brand h1 {
+        font-size: 23px;
+    }
+
+    .topic-heading h2 {
+        font-size: 30px;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 500px) {
+
+    header {
+        padding: 20px 6%;
+    }
+
+    .header-top {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .header-logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    main {
+        padding: 0 18px 50px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-spacing {
+        height: 75px;
+    }
+
+    .topic-heading h2 {
+        font-size: 26px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="header-top">
+
+        <div class="header-brand">
+
+            <img src="logo.jpg"
+                 alt="WeBio Logo"
+                 class="header-logo">
+
+            <h1>WEBIO | ONLINE RESOURCES</h1>
+
+        </div>
+
+        <a href="index.html" class="home-button">
+            BACK TO HOME
+        </a>
+
+    </div>
+
+</header>
+
+<p class="header-description">
+    These are some of the most helpful websites and online resources found on the web.
+    They will help students find what they need for each topic of both lessons.
+    Once a website is clicked, students will be redirected to the selected website through its link.
+</p>
+
+
+<!-- MAIN CONTENT -->
+<main>
+
+    <!-- SPACE BEFORE FIRST TOPIC -->
+    <div class="section-spacing"></div>
+
+
+    <!-- THE CELL -->
+    <div class="topic-heading">
+        <h2>The Cell</h2>
+    </div>
+
+
+    <!-- THE CELL WEBSITE LINKS -->
+    <div class="resource-grid">
+
+        <a href="https://www.britannica.com/science/cell-theory"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Cell Theory</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=britannica.com&sz=128"
+                 alt="Britannica logo">
+
+        </a>
+
+
+        <a href="https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Cell Structures</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=training.seer.cancer.gov&sz=128"
+                 alt="SEER Training logo">
+
+        </a>
+
+
+        <a href="https://byjus.com/biology/cell-organelles/"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Cell Organelles</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=byjus.com&sz=128"
+                 alt="BYJU'S logo">
+
+        </a>
+
+
+        <a href="https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Introductory_Biology_(CK-12)/02%3A_Cell_Biology/2.03%3A_Prokaryotic_and_Eukaryotic_Cells"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Prokaryotic and Eukaryotic Cells</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=bio.libretexts.org&sz=128"
+                 alt="LibreTexts logo">
+
+        </a>
+
+
+        <a href="https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Functions of Cell Parts</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=training.seer.cancer.gov&sz=128"
+                 alt="SEER Training logo">
+
+        </a>
+
+    </div>
+
+
+    <!-- SPACE BETWEEN TOPICS -->
+    <div class="section-spacing"></div>
+    <div class="section-spacing"></div>
+
+
+    <!-- THE CELL CYCLE -->
+    <div class="topic-heading">
+        <h2>The Cell Cycle</h2>
+    </div>
+
+
+    <!-- THE CELL CYCLE WEBSITE LINKS -->
+    <div class="resource-grid">
+
+        <a href="https://www.genome.gov/genetics-glossary/Cell-Cycle"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Cell Cycle</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=genome.gov&sz=128"
+                 alt="National Human Genome Research Institute logo">
+
+        </a>
+
+
+        <a href="https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/General_Biology_(Boundless)/10%3A_Cell_Reproduction/10.02%3A_The_Cell_Cycle/10.2A%3A_Interphase"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Interphase</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=bio.libretexts.org&sz=128"
+                 alt="LibreTexts logo">
+
+        </a>
+
+
+        <a href="https://www.genome.gov/genetics-glossary/Mitosis"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Mitosis</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=genome.gov&sz=128"
+                 alt="National Human Genome Research Institute logo">
+
+        </a>
+
+
+        <a href="https://bio.libretexts.org/Courses/Lumen_Learning/Biology_for_Non-Majors_I_(Lumen)/07%3A_Cell_Division/7.04%3A_Cell_Cycle_Checkpoints"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Cell-Cycle Checkpoints</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=bio.libretexts.org&sz=128"
+                 alt="LibreTexts logo">
+
+        </a>
+
+
+        <a href="https://bio.libretexts.org/Courses/Ohio_State_University/Ohio_State_University_SP22%3A_Molecular_Genetics_4606_(Chamberlin)/01%3A_The_Cell_Cycle/1.03%3A_Regulation_of_the_Cell_Cycle"
+           target="_blank" rel="noopener noreferrer" class="resource-card">
+
+            <h3>Cell-Cycle Regulation</h3>
+
+            <img class="site-logo"
+                 src="https://www.google.com/s2/favicons?domain=bio.libretexts.org&sz=128"
+                 alt="LibreTexts logo">
+
+        </a>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <p>WEBIO | General Biology Learning Platform</p>
+
+</footer>
+
+</body>
+</html>

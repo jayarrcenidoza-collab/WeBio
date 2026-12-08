@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEBIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="Logo.jpg" alt="WEBIO Logo" class="logo-img">
+        </div>
+
+        <nav>
+    <a href="index.html">Home</a>
+    <a href="#topics">Topics</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#resources">Resources</a>
+    <a href="bio-games.html">Games</a>
+    <a href="#contact">Contact</a>
+</nav>
+    </header>
+
+      
+<section class="hero">
+
+    <div class="hero-content">
+
+        <!-- LEFT SIDE: TEXT -->
+        <div class="hero-text">
+
+            <h2>WeBio</h2>
+
+            <p>BIOLOGY 1 LEARNING PLATFORM</p>
+
+            <div class="hero-message">
+                YOUR LEARNING STARTS HERE!
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE: CIRCULAR LOGO -->
+        <div class="hero-logo-container">
+            <img src="Logo.jpg"
+                 alt="WEBIO Logo"
+                 class="hero-logo">
+        </div>
+
+    </div>
+
+</section>
+
+
+    <section id="topics">
+        <h2 class="section-title">Biology Topics</h2>
+        <h3 class="quarter-heading">Quarter 1: Cell Biology</h3>
+
+        <div class="lesson-grid">
+            <div class="lesson-card">
+                <div class="lesson-card-content">
+                    <div class="lesson-number">1</div>
+                    <div>
+                        <p class="lesson-label">LESSON 1</p>
+                        <h3>The Cell</h3>
+                        <p>Learn about the basic unit of life, its structures, and the functions of its parts.</p>
+                    </div>
+                </div>
+                <button class="lesson-button"
+    onclick="window.location.href='lesson1.html'">
+    Open Lesson
+</button>
+
+            </div>
+
+            <a class="lesson-card lesson-link" href="lesson2.html" aria-label="Open Lesson 2: The Cell Cycle">
+                <div class="lesson-card-content">
+                    <div class="lesson-number">2</div>
+                    <div>
+                        <p class="lesson-label">LESSON 2</p>
+                        <h3>The Cell Cycle</h3>
+                        <p>Explore how cells grow, copy their DNA, and divide to form new cells.</p>
+                    </div>
+                </div>
+                <span class="lesson-button">Open Lesson</span>
+            </a>
+        </div>
+    </section>
+
+    <section id="quiz" class="quiz">
+        <h2 class="section-title">Practice Quiz</h2>
+        <p>Test your General Biology knowledge.</p>
+        <br>
+<button type="button" onclick="window.location.href='quiz1.html'">
+    Start Quiz
+</button>    </section>
+
+   
+<section id="resources">
+
+    <h2 class="section-title">Study Resources</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Topic Resources</h3>
+            <p>Review Lessons and Study Materials.</p>
+            <a href="online-resources.html" class="resource-button">
+    EXPLORE ONLINE RESOURCES
+</a>
+        </div>
+
+        <div class="card">
+            <h3>Video Lessons</h3>
+            <p>Watch educational Biology videos.</p>
+
+            <a href="video-lessons.html" class="resource-button">
+                Open Video Lessons
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Bio Games</h3>
+            <p>Improve your Biology knowledge through interactive games.</p>
+
+            <a href="bio-games.html" class="resource-button">
+                Play Bio Games
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <section id="contact">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-info">
+            <p>Email: jayarrcenidoza@gmail.com</p>
+            <p>WEBIO General Biology 1</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 WEBIO. General Biology Learning.</p>
+    </footer>
+
+    <script>
+        function lesson(topic) {
+            alert("Opening lesson: " + topic);
+        }
+
+        function quiz() {
+            let score = 0;
+            const answer = prompt("What is the basic unit of life?");
+
+            if (answer && answer.trim().toLowerCase() === "cell") {
+                score++;
+            }
+
+            alert("Quiz Finished!\nYour Score: " + score + "/1");
+        }
+
+        function searchTopic() {
+            const topic = document.getElementById("search").value.trim();
+
+            if (topic === "") {
+                alert("Please enter a topic.");
+                return;
+            }
+
+            alert("Searching for: " + topic);
+        }
+    </script>
+
+</body>
+</html>

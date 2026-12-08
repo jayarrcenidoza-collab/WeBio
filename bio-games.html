@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeBio | Biology Games</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4fff7;
+            color: #222;
+        }
+
+        header {
+            background: #082817;
+            color: white;
+            padding: 30px 40px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        
+        header p {
+            margin-top: 0px;
+            color: #c8dfcf;}
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 25px;
+        }
+
+        .section-title {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* GAME CARDS */
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .game-card {
+            background: white;
+            border-radius: 14px;
+            padding: 25px;
+            border: 1px solid #dcebe0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            transition: 0.2s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+        }
+
+        .game-icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .game-card h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+            color: #14532d;
+        }
+
+        .game-card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+            min-height: 65px;
+        }
+
+        .game-card button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 18px;
+            border: none;
+            border-radius: 8px;
+            background: #14532d;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .game-card button:hover {
+            background: #1b6b3a;
+        }
+
+        /* GAME PLAYER */
+
+        .player-section {
+            margin-top: 55px;
+            display: none;
+        }
+
+        .player-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .player-header h2 {
+            color: #14532d;
+        }
+
+        .player-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .player-buttons a,
+        .player-buttons button {
+            padding: 10px 15px;
+            border-radius: 7px;
+            border: none;
+            text-decoration: none;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .open-button {
+            background: #14532d;
+            color: white;
+        }
+
+        .close-button {
+            background: #e5e7eb;
+            color: #222;
+        }
+
+        .game-frame {
+            width: 100%;
+            height: 650px;
+            border: 2px solid #dcebe0;
+            border-radius: 12px;
+            background: white;
+        }
+
+        .notice {
+            margin-top: 12px;
+            color: #777;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 20px;
+            }
+
+            .container {
+                padding: 25px 15px;
+            }
+
+            .game-frame {
+                height: 500px;
+            }
+        }
+
+
+        /* BACK TO HOME HEADER BUTTON */
+
+header .header-content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+header .home-button {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    background-color: white !important;
+    color: #14532d !important;
+    padding: 12px 22px !important;
+    border: 2px solid white !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+header .home-button:hover {
+    background-color: #dff5e5 !important;
+}
+
+@media (max-width: 600px) {
+    header .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+
+<header>
+    <div class="header-content">
+        <div>
+            <h1>WeBio | Biology Games</h1>
+            <p>Learn Biology through interactive games and simulations.</p>
+        </div>
+
+        <a href="index.html" class="home-button">
+            ← Back to Home
+        </a>
+    </div>
+</header>
+
+
+<main class="container">
+
+    <h2 class="section-title">Explore Biology Games</h2>
+
+    <p class="description">
+        Practice your knowledge of Biology through interactive
+        educational games, activities, and simulations.
+    </p>
+
+    <!-- GAME COLLECTION -->
+
+    <div class="games-grid">
+
+        <div class="game-card">
+            <div class="game-icon">🧫</div>
+            <h3>BioMan Biology</h3>
+            <p>
+                Explore interactive biology games, quizzes,
+                and virtual laboratories covering different
+                biology topics.
+            </p>
+            <button onclick="openGame('bioman')">
+                Play Now
+            </button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🔬</div>
+            <h3>The Lab Games</h3>
+            <p>
+                Explore activities about cell structures,
+                cell transport, osmosis, enzymes, and
+                cellular metabolism.
+            </p>
+            <button onclick="openGame('labgames')">
+                Play Now
+            </button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🧬</div>
+            <h3>Biology Simulations</h3>
+            <p>
+                Experiment with interactive biology
+                simulations and understand scientific
+                concepts through virtual activities.
+            </p>
+            <button onclick="openGame('simulations')">
+                Play Now
+            </button>
+        </div>
+
+    </div>
+
+    <!-- GAME DISPLAY -->
+
+    <section class="player-section" id="playerSection">
+
+        <div class="player-header">
+            <h2 id="gameTitle">Biology Game</h2>
+
+            <div class="player-buttons">
+
+                <a id="openExternal"
+                   class="open-button"
+                   href="#"
+                   target="_blank"
+                   rel="noopener">
+                    Open in New Tab
+                </a>
+
+                <button class="close-button"
+                        onclick="closeGame()">
+                    Close
+                </button>
+
+            </div>
+        </div>
+
+        <iframe
+            id="gameFrame"
+            class="game-frame"
+            src="about:blank"
+            title="External Biology Game"
+            allowfullscreen>
+        </iframe>
+
+        <p class="notice">
+            If the game does not appear, the original website
+            may prevent embedding. Use the Open in New Tab
+            button to access the activity.
+        </p>
+
+    </section>
+
+</main>
+
+<script>
+
+    const games = {
+
+        bioman: {
+            title: "BioMan Biology",
+            url: "https://biomanbio.com/"
+        },
+
+        labgames: {
+            title: "The Lab Games - Biology",
+            url: "https://thelabgames.org/biology/"
+        },
+
+        simulations: {
+            title: "Biology Simulations",
+            url: "https://www.biologysimulations.com/"
+        }
+
+    };
+
+    function openGame(game) {
+
+        const selectedGame = games[game];
+
+        document.getElementById("gameTitle").textContent =
+            selectedGame.title;
+
+        document.getElementById("gameFrame").src =
+            selectedGame.url;
+
+        document.getElementById("openExternal").href =
+            selectedGame.url;
+
+        const player = document.getElementById("playerSection");
+
+        player.style.display = "block";
+
+        player.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }
+
+    function closeGame() {
+
+        document.getElementById("gameFrame").src =
+            "about:blank";
+
+        document.getElementById("playerSection").style.display =
+            "none";
+
+    }
+
+</script>
+
+</body>
+</html>

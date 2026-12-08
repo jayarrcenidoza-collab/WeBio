@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Results | WEBIO</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="quiz.js" defer></script>
+
+    <style>
+        .quiz-result-section {
+            min-height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+            background: #f4fff7;
+        }
+
+        .quiz-result-card {
+            width: 100%;
+            max-width: 430px;
+            padding: 35px 30px;
+            background: white;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+
+        .quiz-result-card h1 {
+            color: #14532d;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .result-subtitle {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .score-box {
+            background: #d9ffe5;
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 20px;
+        }
+
+        .score-label {
+            color: #14532d;
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        #quiz-score {
+            font-size: 48px;
+            font-weight: bold;
+            color: #14532d;
+        }
+
+        #quiz-result-message {
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .result-button {
+            display: block;
+            width: 100%;
+            padding: 13px;
+            margin-top: 12px;
+            background: #14532d;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .result-button:hover {
+            background: #0f3d21;
+        }
+
+        .result-home-button {
+            background: #e5f5e9;
+            color: #14532d;
+        }
+
+        .result-home-button:hover {
+            background: #c9ebd3;
+        }
+
+        @media (max-width: 480px) {
+            .quiz-result-card {
+                padding: 28px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="Logo.jpg" alt="WEBIO Logo" class="logo-img">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#topics">Topics</a>
+        </nav>
+    </header>
+
+    <section class="quiz-result-section">
+
+        <div class="quiz-result-card" id="quiz-result-content">
+
+            <h1>Quiz Completed!</h1>
+
+            <p class="result-subtitle">
+                You have successfully completed the General Biology Quiz.
+            </p>
+
+            <div class="score-box">
+
+                <p class="score-label">YOUR FINAL SCORE</p>
+
+                <div id="quiz-score">0 / 15</div>
+
+            </div>
+
+            <p id="quiz-result-message">
+                Calculating your results...
+            </p>
+
+            <button
+                type="button"
+                class="result-button"
+                onclick="retryWebioQuiz()">
+                Try Again
+            </button>
+
+            <a href="index.html" class="result-button result-home-button">
+                Back to Home
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 WEBIO. General Biology Learning.</p>
+    </footer>
+
+</body>
+</html>
+
